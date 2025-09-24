@@ -1,0 +1,78 @@
+body{
+  background-image: url('../asset/ruangan.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+
+.navbar {
+  z-index: 1000;
+}
+
+.login-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 450px;
+  padding: 30px;
+  transform: translate(-50%, -50%);
+  background-color: #473c33 rgba(255, 255, 255, 0.13);
+  backdrop-filter: blur(50px);
+  box-sizing: border-box;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.6);
+  border-radius: 10px;
+  z-index: 500;
+}
+
+.login-box .user-box {
+  position: relative;
+}
+
+.login-box .user-box input[type="date"] {
+  margin-top: 30px;
+}
+
+.login-box .user-box input,
+.login-box .user-box select{
+  width: 100%;
+  padding: 10px 0;
+  font-size: 16px;
+  color: #000000;
+  margin-bottom: 30px;
+  border: none;
+  border-bottom: 1px solid #000000;
+  outline: none;
+  background: transparent;
+}
+
+.login-box .user-box label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 10px 0;
+  font-size: 16px;
+  color: black;
+  pointer-events: none;
+  transition: 0.5s;
+}
+
+.login-box .user-box input:focus ~ label,
+.login-box .user-box input:valid ~ label,
+.login-box .user-box select:focus ~ label,
+.login-box .user-box select:valid ~ label,
+.login-box .user-box input[type="date"]:focus ~ label,
+.login-box .user-box input[type="date"]:valid ~ label {
+  top: -20px;
+  left: 0;
+  color: black;
+  font-size: 14px;
+}
+
+.right img{
+  width: 450px;
+  height: 100%;
+}
+
+.input-group{
+  margin-bottom: 20px;
+}

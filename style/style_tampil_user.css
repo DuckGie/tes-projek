@@ -1,0 +1,11 @@
+body{
+  margin: 0;
+  padding: 0;
+  background-color: #edf0fb;
+}
+  
+.content {
+  margin-left: 100px; /* Sama dengan lebar sidebar */
+  padding: 20px; /* Sesuaikan padding sesuai kebutuhan */
+  box-sizing: border-box;
+}
